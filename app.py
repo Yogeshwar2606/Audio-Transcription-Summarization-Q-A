@@ -111,7 +111,7 @@ def download_audio():
         ffmpeg_dirs = [
             r'C:\Program Files\ffmpeg\bin',
             r'C:\ffmpeg\bin',
-            r'C:\ffmpeg\ffmpeg(inside)\bin',  # ✅ Your known correct path
+            r'C:\Users\yoges\OneDrive\Desktop\ffmpeg-7.1.1-full_build\bin',  # ✅ Your known correct path
         ]
 
         ffmpeg_found = False
